@@ -22,8 +22,14 @@ reference it again somewhere else.
 #### Syntax changes. 
 When two things can be accomplished two different ways, choose
 the simpler one. or the prettier one. instead of:
- ```{%if x %}{{x}}{% else %}{{y}}{% endif %}```
-lets instead use: ```{{ x | default: y }}``` So much better.
+ ```
+{%if x %}{{x}}{% else %}{{y}}{% endif %}
+```
+lets instead use: 
+```
+{{ x | default: y }}
+``` 
+So much better.
 
 #### namespace removal. 
 This one is tricky, cause it may break things.
